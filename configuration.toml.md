@@ -1,3 +1,4 @@
+...
 enable_custom_labels = true
 
 [custom_labels."SQL query"]
@@ -5,3 +6,4 @@ description = "Adds or modify SQL query"
 
 [custom_labels."Secret key"]
 description = "Adds a secret key"
+...
