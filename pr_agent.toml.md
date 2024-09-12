@@ -1,5 +1,5 @@
 
-[pr_reviewer] # /review #
+[pr_description]
 enable_custom_labels = true
 
 [custom_labels."SQL query"]
